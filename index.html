@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wrong Beast</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="description" content="Nobody has ever seen this animal alive. Put its bones together, wake it, and see what your guess does to it." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wrong Beast" />
+    <meta property="og:description" content="Nobody has ever seen this animal alive. Put its bones together, wake it, and see what your guess does to it." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#14110e" />
+    <script>
+      // If the program cannot load or start, say so instead of leaving dead buttons.
+      function failed() {
+        if (document.querySelector('canvas') || !document.querySelector('#no-3d').hidden) return;
+        document.querySelector('#title').hidden = true;
+        document.querySelector('#no-start').hidden = false;
+      }
+      addEventListener('error', () => document.readyState === 'loading' ? addEventListener('DOMContentLoaded', failed) : failed(), true);
+    </script>
+    <script>
+      // A press before the hall is ready is kept, and answered as soon as it is.
+      addEventListener('click', ({ target }) => {
+        if (!/^start/.test(target.id)) return;
+        window.pressed = target.id === 'start';
+        target.textContent = 'One moment';
+      });
+    </script>
+    <script nomodule>addEventListener('DOMContentLoaded', failed);</script>
+    <noscript><style>#title .buttons{display:none}</style></noscript>
+    <style>:root{--ink:#f1e6d3;--dim:#c9b592;--line:#6d5c45;--panel:#1d1814;--accent:#d9822b;--night:#14110e}html,body{height:100%}body{background:var(--night);color:var(--ink);margin:0;font:16px/1.45 Georgia,serif;display:grid;overflow:hidden}#stage{min-width:0;min-height:0;position:relative;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;position:absolute;inset:0}#pictures{z-index:1;pointer-events:none;position:absolute;inset:0;overflow:hidden}#pictures canvas{transform-origin:0 0;inset:0 auto auto 0}#pictures img{opacity:0;width:1px;height:1px;position:absolute}#waking-text{font-size:22px}[hidden]{display:none!important}h1,h2,p{margin:0;font-weight:400}h1{z-index:1;pointer-events:none;font-size:20px;position:fixed;top:24px;left:28px}h2{text-wrap:balance;outline:none;font-size:34px;line-height:1.15}#corner{z-index:1;gap:8px;display:flex;position:fixed;top:16px;right:28px}body:has(:is(#waking,#ending):not([hidden])) #enter-vr{display:none}#panel{z-index:1;pointer-events:none;text-shadow:0 0 14px var(--night), 0 1px 3px var(--night);position:fixed;inset:auto 28px 28px}#panel>div{justify-content:space-between;align-items:end;gap:48px;display:flex}.say{gap:8px;max-width:46ch;display:grid}.do{justify-items:end;gap:12px;max-width:520px;display:grid}.do[hidden]{display:none}:is(#panel,#title) :is(button,input,a,label,summary){pointer-events:auto}.buttons{flex-wrap:wrap;justify-content:end;gap:8px;display:flex}button{border:1px solid var(--line);min-height:44px;color:inherit;font:inherit;cursor:pointer;background:#2a231c;border-radius:4px;padding:0 16px}button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.main{background:var(--accent);border-color:var(--accent);color:var(--night)}#posture{gap:24px;display:flex}#posture label{color:var(--dim);font-size:14px;display:block}input[type=range]{width:220px;height:28px;accent-color:var(--accent);margin:0}:is(button,input,a,summary):focus-visible{outline:3px solid var(--ink);outline-offset:2px}summary{min-height:44px;color:var(--dim);cursor:pointer;justify-content:end;align-items:center;font-size:14px;display:flex}summary:before{content:"+";margin-right:8px}details[open]>summary:before{content:"−"}.check{align-items:center;gap:10px;min-height:44px;display:flex}.check input{width:20px;height:20px;accent-color:var(--accent)}.era{color:var(--accent)}.small{color:var(--dim);font-size:14px}a{color:inherit}#title{z-index:2;text-shadow:0 0 18px var(--night), 0 1px 4px var(--night);padding:0 28px 32px;position:fixed;inset:auto auto 0 0}#title h2{margin:0 0 12px;font-size:clamp(44px,7vw,84px);line-height:1}#title p{margin:0 0 24px;font-size:20px}#title .buttons{justify-content:start}#no-3d,#no-start{z-index:3;background:var(--night);padding:15vh 28px;position:fixed;inset:0}body.titled :is(h1,#panel,#sound),body:not(.titled) #title{display:none}#card{box-sizing:border-box;border:1px solid var(--line);background:var(--night);width:min(92vw,1040px);max-height:94dvh;color:var(--ink);border-radius:4px;padding:12px}#card::backdrop{background:#0a0704b8}#card-body{background:#f0e6d4;grid-template-columns:3fr 2fr;align-items:center;display:grid}#card-picture{aspect-ratio:1200/760;overflow:hidden}#card canvas{touch-action:auto;width:100%;height:auto;display:block;position:static}#card-text{color:#1c140d;align-content:start;gap:8px;padding:16px 24px;display:grid}#card-text h2{font-size:28px}#card-text :is(p:first-of-type,p:nth-of-type(3)){color:#5f5140;font-size:14px}#card-state{text-align:right;min-height:1.45em;padding:6px 0;font-size:14px}body.taken,body.taken *{cursor:none!important}@media (hover:hover){body.taken #skip{visibility:hidden}}.sr{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden}@media (height<=480px) and (orientation:landscape){h1{top:14px;left:16px}h2{font-size:22px}#corner{top:8px;right:12px}#panel{inset:auto 16px 12px}#panel>div{gap:24px}.say,.do,.buttons{gap:6px}button{padding:0 12px}#title{padding:0 16px 14px}#title h2{margin-bottom:6px;font-size:40px}#title p{margin-bottom:10px;font-size:16px}}@media (width<=700px) and (orientation:portrait){body{height:100dvh}h1{top:18px;left:16px}h2{font-size:24px}#corner{top:8px;right:12px}#title{padding-inline:16px}#panel{box-sizing:border-box;background:var(--panel);height:264px;text-shadow:none;pointer-events:auto;padding:12px 16px;inset:auto 0 0;overflow-y:auto}:is(#panel:has(#waking:not([hidden])),#panel:not(:has(>div:not([hidden])))){pointer-events:none;text-shadow:0 0 14px var(--night), 0 1px 3px var(--night);background:0 0}#panel>div{flex-direction:column;align-items:stretch;gap:8px}#panel>div>*{display:contents}#panel>div>.do[hidden]{display:none}#panel>div>*>*{order:1}#panel>div>.say>:is(h2,p:first-of-type,#verdict-era),#panel>div>.do>.buttons,#build #posture{order:0}#waking{box-sizing:border-box;min-height:100%}#card-body{grid-template-columns:minmax(0,1fr)}#card-text{padding:16px}#skip{pointer-events:auto;align-self:end;margin-top:auto}#panel .main{order:-1}#panel .buttons{reading-flow:flex-visual}#in-room{order:1}.buttons,summary{justify-content:start}#posture{flex-wrap:wrap;gap:8px 24px}}</style>
+    <script type="module" crossorigin src="./assets/index-DUVyNvuV.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three.core-BnLH9kSL.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-Bt9HD21C.js">
+    <meta property="og:url" content="https://zochyyyyyy.github.io/wrong-beast/">
+    <meta property="og:image" content="https://zochyyyyyy.github.io/wrong-beast/cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Head of an Iguanodon, half living skin, half bare skull, with a horn on its nose.">
+  </head>
+  <body class="titled">
+    <h1>Wrong Beast</h1>
+    <div id="corner"><button type="button" id="enter-vr" hidden>Enter VR</button><button type="button" id="sound" aria-pressed="false">Sound off</button></div>
+    <section id="title" aria-label="Start">
+      <h2>Wrong Beast</h2>
+      <p>Nobody has ever seen this animal alive.<br />People have put its bones together before. Very different animals stood up.<br />Take care how you do it. It gets a turn afterwards.</p>
+      <div class="buttons"><button type="button" id="start" class="main">Start with sound</button><button type="button" id="start-silent">Start in silence</button></div>
+    </section>
+    <main id="stage">
+      <!-- What the machine was given and what it drew: the real files, not a re-enactment, shown as a print under a lamp (src/machinePictures.js). -->
+      <div id="pictures" hidden>
+        <img id="picture-bones" alt="The picture the machine was given: the bare skeleton from the side." />
+        <img id="picture-drawing" alt="What it drew: the same animal with skin and muscle." />
+      </div>
+    </main>
+    <section id="no-3d" role="alert" hidden>
+      <h2>This hall needs 3D graphics.</h2>
+      <p>Your browser could not start WebGL. Turn on hardware acceleration in its settings, or open this page in another browser.</p>
+    </section>
+    <section id="no-start" role="alert" hidden>
+      <h2>The hall did not open.</h2>
+      <p>Part of this page could not load. Reload it, or open it in an up-to-date browser.</p>
+    </section>
+    <noscript><p>This piece needs JavaScript. Turn it on in your browser and reload the page.</p></noscript>
+    <section id="panel" aria-label="Your animal">
+      <div id="build">
+        <div class="say"><h2 id="step"></h2><p id="hint"></p></div>
+        <div class="do" id="do">
+          <div class="buttons" id="sockets" role="group" aria-label="Places for this bone"></div>
+          <div id="posture">
+            <div><label for="tilt">Back: level to upright</label><input id="tilt" type="range" step="1" /></div>
+            <div id="droop-row"><label for="droop">Tail: straight to droop</label><input id="droop" type="range" step="1" /></div>
+          </div>
+          <details id="placed-row" hidden><summary>Take a bone off</summary><div class="buttons" id="placed"></div></details>
+          <div class="buttons">
+            <span class="buttons" id="bones"></span>
+            <button type="button" id="mend">Mend the tail</button>
+            <button type="button" id="wake" class="main">I’m sure. Wake it.</button>
+          </div>
+        </div>
+      </div>
+      <div id="waking" hidden><p class="say" id="waking-text"></p><div class="do"><button type="button" id="skip" hidden>Skip</button></div></div>
+      <div id="verdict" hidden>
+        <div class="say">
+          <h2 id="verdict-title" tabindex="-1"></h2>
+          <p id="verdict-detail"></p>
+          <p id="verdict-era" class="era"></p>
+          <p id="verdict-fact"></p>
+        </div>
+        <div class="do">
+          <div class="buttons">
+            <button type="button" id="in-room" hidden>See it in your room</button>
+            <button type="button" id="again">Change your mind</button>
+            <button type="button" id="keep">See its label</button>
+            <button type="button" id="next" class="main">Give the bones to a machine</button>
+          </div>
+          <label class="check"><input type="checkbox" id="xray" /> Show the bones inside</label>
+          <p class="small">The limb and skull lengths follow published measurements. The rest is our own model: spine, tail, weights, joints, flesh, colours and where the tail breaks.</p>
+        </div>
+      </div>
+      <div id="machine" hidden>
+        <div class="say">
+          <h2 id="machine-title" tabindex="-1">The machine had to guess too.</h2>
+          <p><strong id="machine-share"></strong> of the bone surface ended up outside the body.<span id="machine-glow"> Those parts glow.</span></p>
+          <p>An image model drew flesh on an earlier picture of these bones, and Meshy turned the drawing into 3D.</p>
+        </div>
+        <div class="do">
+          <div class="buttons"><button type="button" id="rebuild" class="main">The animal wants a turn</button></div>
+          <label class="check"><input type="checkbox" id="machine-xray" checked /> Show the bones inside</label>
+          <p class="small">Model created with <a href="https://www.meshy.ai" target="_blank" rel="noopener">Meshy</a>, drawing made with Nano Banana inside Meshy, both <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. We simplified the model, coloured it from the drawing, fitted it over the bones, at most 5% larger than drawn, and measured what still stuck out.</p>
+        </div>
+      </div>
+      <div id="ending" hidden>
+        <div class="say">
+          <h2 id="ending-title" tabindex="-1">Human.</h2>
+          <p id="ending-lines">Four-footed. Horn, purpose uncertain. Known from one specimen.</p>
+          <p class="era">Hardly any hair. The bones did not mention it.</p>
+          <p id="ending-xray" hidden>What glows was never yours.</p>
+        </div>
+        <div class="do">
+          <div class="buttons">
+            <button type="button" id="keep-yours">See your own label</button>
+            <button type="button" id="restart">Move the spike again</button>
+            <button type="button" id="loose" class="main">Build it from loose bones</button>
+          </div>
+          <label class="check"><input type="checkbox" id="ending-see" /> Show the bones inside</label>
+        </div>
+      </div>
+    </section>
+    <dialog id="card" aria-label="Museum label">
+      <div id="card-body"><div id="card-picture"></div><div id="card-text"></div></div>
+      <p id="card-state" role="status"></p>
+      <div class="buttons"><button type="button" id="card-close">Close</button><button type="button" id="card-save" class="main">Save the picture</button></div>
+    </dialog>
+    <p class="sr" id="live" role="status"></p>
+  </body>
+</html>

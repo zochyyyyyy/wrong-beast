@@ -1,0 +1,23 @@
+[
+ {
+  "name": "a",
+  "synthetic": false,
+  "posture": "A",
+  "outsidePercent": 10.28,
+  "plusMinus": 0.07
+ },
+ {
+  "name": "b",
+  "synthetic": false,
+  "posture": "B",
+  "outsidePercent": 19.15,
+  "plusMinus": 0.18
+ },
+ {
+  "name": "c",
+  "synthetic": false,
+  "posture": "C",
+  "outsidePercent": 15.52,
+  "plusMinus": 0.13
+ }
+]

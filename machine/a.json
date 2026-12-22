@@ -1,0 +1,349 @@
+{
+ "name": "a",
+ "synthetic": false,
+ "source": {
+  "file": "A.glb",
+  "bytes": 757140,
+  "sha256": "01fc6d832d1375d8b5db786cd3d7338e933d51b97bf8983d35dd330d9d1af996"
+ },
+ "posture": {
+  "id": "A",
+  "tilt": -5,
+  "droop": 25,
+  "spikeSockets": [
+   "nose"
+  ]
+ },
+ "transform": {
+  "note": "Already applied to the GLB. Maps the original file to skeleton metres: position + rotate(scale * p), with p.x negated first if mirrored.",
+  "scale": 5.438609122245453,
+  "mirrored": false,
+  "quaternion": [
+   0.043200531659541436,
+   0.7087474404841275,
+   0.02950334632939372,
+   0.7035199586556866
+  ],
+  "position": [
+   -0.33187397880551095,
+   1.3269449041466133,
+   -0.08489532410250164
+  ],
+  "matrix": [
+   -0.03473511118376186,
+   0.5588112052495163,
+   -5.409712810631457,
+   0,
+   0.10727192309856894,
+   5.4088410759909555,
+   0.5580323769811171,
+   0,
+   5.437440150579797,
+   -0.10313794710020115,
+   -0.045567063787013036,
+   0,
+   -0.33187397880551095,
+   1.3269449041466133,
+   -0.08489532410250164,
+   1
+  ]
+ },
+ "mesh": {
+  "sourceTriangles": 42020,
+  "triangles": 25000,
+  "hollowTrianglesDropped": 676,
+  "shells": 1,
+  "turnedOutwards": 0,
+  "hiddenShellsDropped": 0,
+  "openEdges": 30,
+  "clashingEdges": 0,
+  "reductionMillimetres": {
+   "mean": 0.4,
+   "worst": 4.6
+  }
+ },
+ "results": {
+  "outsidePercent": 10.28,
+  "plusMinus": 0.07,
+  "lowest": 10.07,
+  "highest": 10.45,
+  "asPaintedPercent": 17.1,
+  "samples": 4000,
+  "repeats": 12,
+  "bones": [
+   {
+    "id": "spineA",
+    "area": 2.4439,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "spineB",
+    "area": 3.3371,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "neck",
+    "area": 1.135,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "skull",
+    "area": 1.0699,
+    "outsidePercent": 0,
+    "plusMinus": 0.1
+   },
+   {
+    "id": "tailA",
+    "area": 1.7692,
+    "outsidePercent": 0.8,
+    "plusMinus": 0.2
+   },
+   {
+    "id": "tailB",
+    "area": 0.6679,
+    "outsidePercent": 2.1,
+    "plusMinus": 0.5
+   },
+   {
+    "id": "tailC",
+    "area": 0.1492,
+    "outsidePercent": 1.1,
+    "plusMinus": 0.8
+   },
+   {
+    "id": "femurL",
+    "area": 0.4548,
+    "outsidePercent": 29.1,
+    "plusMinus": 1
+   },
+   {
+    "id": "femurR",
+    "area": 0.4548,
+    "outsidePercent": 2.9,
+    "plusMinus": 0.9
+   },
+   {
+    "id": "tibiaL",
+    "area": 0.3281,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "tibiaR",
+    "area": 0.3281,
+    "outsidePercent": 27.9,
+    "plusMinus": 2.2
+   },
+   {
+    "id": "footL",
+    "area": 0.1206,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "footR",
+    "area": 0.1206,
+    "outsidePercent": 92,
+    "plusMinus": 2.7
+   },
+   {
+    "id": "toesL",
+    "area": 0.1468,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "toesR",
+    "area": 0.1468,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "humerusL",
+    "area": 0.2321,
+    "outsidePercent": 32.1,
+    "plusMinus": 1.9
+   },
+   {
+    "id": "humerusR",
+    "area": 0.2321,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "forearmL",
+    "area": 0.1496,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "forearmR",
+    "area": 0.1496,
+    "outsidePercent": 23.2,
+    "plusMinus": 2.8
+   },
+   {
+    "id": "handL",
+    "area": 0.0647,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "handR",
+    "area": 0.0647,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "fingersL",
+    "area": 0.0691,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "fingersR",
+    "area": 0.0691,
+    "outsidePercent": 100,
+    "plusMinus": 0
+   },
+   {
+    "id": "iliumL",
+    "area": 0.3267,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "sacrumL",
+    "area": 0.1634,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "ischiumL",
+    "area": 0.1198,
+    "outsidePercent": 0.3,
+    "plusMinus": 0.6
+   },
+   {
+    "id": "pubisL",
+    "area": 0.17,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "scapulaL",
+    "area": 0.2862,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "coracoidL",
+    "area": 0.1049,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "iliumR",
+    "area": 0.3267,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "sacrumR",
+    "area": 0.1634,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "ischiumR",
+    "area": 0.1198,
+    "outsidePercent": 1.7,
+    "plusMinus": 1
+   },
+   {
+    "id": "pubisR",
+    "area": 0.17,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "scapulaR",
+    "area": 0.2862,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   },
+   {
+    "id": "coracoidR",
+    "area": 0.1049,
+    "outsidePercent": 0,
+    "plusMinus": 0
+   }
+  ],
+  "spikes": [
+   {
+    "id": "spikeNose",
+    "area": 0.0668,
+    "outsidePercent": 69,
+    "plusMinus": 0.1
+   }
+  ]
+ },
+ "checks": {
+  "originalMeshOutsidePercent": 10.2,
+  "refitsOutsidePercent": [
+   10.43,
+   10.28,
+   10.38
+  ],
+  "outlineOverlapPercent": 90.9,
+  "size": {
+   "comparedWith": "the picture it was made from",
+   "chosen": 1.048,
+   "largestAllowed": 1.05,
+   "atLimit": true
+  },
+  "ifSizedDifferently": [
+   {
+    "size": 0.9,
+    "outsidePercent": 24.2
+   },
+   {
+    "size": 0.95,
+    "outsidePercent": 18.5
+   },
+   {
+    "size": 1,
+    "outsidePercent": 13.7
+   },
+   {
+    "size": 1.05,
+    "outsidePercent": 10.3
+   },
+   {
+    "size": 1.1,
+    "outsidePercent": 9.1
+   },
+   {
+    "size": 1.2,
+    "outsidePercent": 7.6
+   }
+  ],
+  "otherDirections": [
+   {
+    "turnedByDegrees": 180,
+    "upsideDown": false,
+    "outsidePercent": 22.4
+   }
+  ]
+ },
+ "bonesPrint": [
+  354240,
+  16.1125,
+  1.6123,
+  1.6499,
+  0.0006
+ ]
+}

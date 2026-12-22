@@ -1,0 +1,50 @@
+Third-party notices for Wrong Beast
+
+Wrong Beast includes the work of others listed below.
+
+
+1. three.js 0.188.0
+   https://threejs.org
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+2. Animal body models: the .glb files in machine/
+
+Model created with Meshy, CC BY 4.0
+https://www.meshy.ai
+Licence: https://creativecommons.org/licenses/by/4.0/
+
+Changes: the models were moved, turned and scaled to fit the skeleton, and
+simplified to fewer triangles. The page colours them from the drawings they
+were made from (machine/skin/), and moves them with the skeleton inside.
+
+
+3. Drawings of the animal: the -drawing.jpg files in machine/
+
+Pictures made with the image model Nano Banana inside the Meshy web app, CC BY 4.0
+https://www.meshy.ai
+Licence: https://creativecommons.org/licenses/by/4.0/
+
+Changes: reduced in size. The colours of the models (machine/skin/) are taken
+from these drawings, mirrored and filled in where the drawing shows nothing.
