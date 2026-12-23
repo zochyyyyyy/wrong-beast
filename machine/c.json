@@ -52,6 +52,7 @@
  "mesh": {
   "sourceTriangles": 34116,
   "triangles": 25000,
+  "headTrianglesSpared": 2781,
   "hollowTrianglesDropped": 0,
   "shells": 1,
   "turnedOutwards": 0,
@@ -60,14 +61,14 @@
   "clashingEdges": 0,
   "reductionMillimetres": {
    "mean": 0.2,
-   "worst": 4.5
+   "worst": 5.4
   }
  },
  "results": {
-  "outsidePercent": 15.52,
-  "plusMinus": 0.13,
-  "lowest": 15.18,
-  "highest": 15.95,
+  "outsidePercent": 15.5,
+  "plusMinus": 0.14,
+  "lowest": 15.07,
+  "highest": 15.93,
   "asPaintedPercent": 25.6,
   "samples": 4000,
   "repeats": 12,
@@ -76,7 +77,7 @@
     "id": "spineA",
     "area": 2.4439,
     "outsidePercent": 3.2,
-    "plusMinus": 0.2
+    "plusMinus": 0.1
    },
    {
     "id": "spineB",
@@ -93,14 +94,14 @@
    {
     "id": "skull",
     "area": 1.0699,
-    "outsidePercent": 6.2,
-    "plusMinus": 0.7
+    "outsidePercent": 6.1,
+    "plusMinus": 0.6
    },
    {
     "id": "tailA",
     "area": 1.7692,
     "outsidePercent": 9.2,
-    "plusMinus": 0.6
+    "plusMinus": 0.5
    },
    {
     "id": "tailB",
@@ -129,13 +130,13 @@
    {
     "id": "tibiaL",
     "area": 0.3281,
-    "outsidePercent": 34.8,
-    "plusMinus": 2.5
+    "outsidePercent": 35,
+    "plusMinus": 2.4
    },
    {
     "id": "tibiaR",
     "area": 0.3281,
-    "outsidePercent": 27.9,
+    "outsidePercent": 27.7,
     "plusMinus": 1.9
    },
    {
@@ -165,14 +166,14 @@
    {
     "id": "humerusL",
     "area": 0.2321,
-    "outsidePercent": 81.4,
-    "plusMinus": 2.3
+    "outsidePercent": 81.2,
+    "plusMinus": 2.5
    },
    {
     "id": "humerusR",
     "area": 0.2321,
-    "outsidePercent": 66.6,
-    "plusMinus": 1.8
+    "outsidePercent": 66.5,
+    "plusMinus": 1.9
    },
    {
     "id": "forearmL",
@@ -183,8 +184,8 @@
    {
     "id": "forearmR",
     "area": 0.1496,
-    "outsidePercent": 87.6,
-    "plusMinus": 2
+    "outsidePercent": 88.1,
+    "plusMinus": 1.6
    },
    {
     "id": "handL",
@@ -249,7 +250,7 @@
    {
     "id": "iliumR",
     "area": 0.3267,
-    "outsidePercent": 6.2,
+    "outsidePercent": 6.1,
     "plusMinus": 1
    },
    {
