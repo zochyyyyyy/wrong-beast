@@ -1,0 +1,9 @@
+Making Wrong Beast: film/making-wrong-beast.mp4 (47 seconds, 1920 x 1080, 60 frames a second)
+The same film on YouTube: https://www.youtube.com/watch?v=NyKTT_Yd1p0
+The game itself: https://zochyyyyyy.github.io/wrong-beast/
+
+Drawings: made with Nano Banana inside Meshy, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changed by us.
+3D bodies: models created with Meshy (https://www.meshy.ai), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changed by us.
+Code, texts, sounds and film: Claude (Anthropic), an AI coding agent.
+
+What is staged in the film is written under it on YouTube.
